@@ -60,12 +60,12 @@ while (1)
     // Turn ON LED
     HAL_GPIO_WritePin(GPIOC, GPIO_PIN_13, GPIO_PIN_RESET);
 
-    HAL_Delay(500);
+    HAL_Delay(1500);
 
     // Turn OFF LED
     HAL_GPIO_WritePin(GPIOC, GPIO_PIN_13, GPIO_PIN_SET);
 
-    HAL_Delay(500);
+    HAL_Delay(1500);
 }
 ```
 
@@ -112,8 +112,8 @@ BluePill_LED_Blink/
 
 The onboard LED connected to PC13 operates as follows:
 
-- LED ON: 500 ms
-- LED OFF: 500 ms
+- LED ON: 1500 ms
+- LED OFF: 1500 ms
 - Continuous blinking cycle: 1 second
 
 ## Concepts Covered
